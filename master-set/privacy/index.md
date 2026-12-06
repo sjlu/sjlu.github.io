@@ -5,7 +5,7 @@ title: "Master Set Privacy Policy"
 
 # Master Set Privacy Policy
 
-*Last updated: November 5, 2026*
+*Last updated: December 6, 2026*
 
 ## Summary
 
@@ -21,10 +21,11 @@ Card images the app downloads are saved on your device so binders open quickly a
 
 ## What the app sends to load cards
 
-To show sets, cards and prices, the app asks our server for them. These requests never include your name, email, an account, an advertising or device ID, or anything about your collection.
+To show sets, cards and prices, the app asks our server for them. These requests never include your name, email, an account, or an advertising or device ID. Apart from the cards you pick in Buy Missing, they say nothing about your collection.
 
 - **Catalog requests:** which set, Pokédex entry or search you opened. When you search, the words you type are sent to our server, which looks them up with our search provider, [Algolia](https://www.algolia.com/policies/privacy/). Algolia receives only the search words, not your IP address.
 - **Card images:** downloaded from our image storage on Cloudflare.
+- **TCGplayer links:** which card you opened on TCGplayer, or, for Buy Missing, the cards you picked to buy, so TCGplayer can put them in your cart.
 
 Like any website, our server and hosting providers ([Railway](https://railway.com/legal/privacy) and [Cloudflare](https://www.cloudflare.com/privacypolicy/)) receive your IP address and basic device details, such as the iOS version, with each request. Our server logs record the time and address requested, including search words, but not your IP address, so a logged search can't be tied to you. We use these logs only to keep the service running and secure, and they are deleted automatically after a short period.
 
@@ -35,9 +36,9 @@ Like any website, our server and hosting providers ([Railway](https://railway.co
 - No advertising, and no tracking across other apps or websites
 - No selling, renting or sharing of personal data, because we don't collect any
 
-## Links to other sites
+## Links to TCGplayer
 
-The TCGplayer button on a card opens that card on TCGplayer, in Safari or the TCGplayer app. The app adds nothing about you to that link. Once you're there, [TCGplayer's privacy policy](https://www.tcgplayer.com/privacy-policy) applies.
+The TCGplayer button on a card and Buy Missing open TCGplayer in Safari through TCGplayer's affiliate program, run by Impact, so we may earn a commission on what you buy there. The link says only which part of the app it came from and which card, never anything about you. Once you're there, [TCGplayer's privacy policy](https://www.tcgplayer.com/privacy-policy) and [Impact's privacy policy](https://impact.com/privacy-policy/) apply.
 
 ## Deleting your data
 
